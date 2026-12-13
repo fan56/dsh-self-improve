@@ -1,6 +1,6 @@
 {
   "name": "@aiwayds/dsh-self-improve",
-  "version": "0.3.0",
+  "version": "0.3.2",
   "description": "dsh-plugin: the self-improvement loop for dsh — session signals become lessons (auto-applied, low-risk) and skill drafts (human-approved before install); topics-memory's ledger is the input",
   "type": "module",
   "main": "lib/index.js",
@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/fan56/dsh-self-improve",
   "engines": {
-    "node": ">=22.19.0"
+    "node": "^24.22.3 || >=26.13.1"
   },
   "dsh": {
     "bundle": {
