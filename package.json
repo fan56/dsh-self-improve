@@ -1,7 +1,7 @@
 {
   "name": "@aiwayds/dsh-self-improve",
   "version": "0.3.3",
-  "description": "dsh-plugin: the self-improvement loop for dsh — session signals become lessons (auto-applied, low-risk) and skill drafts (human-approved before install); topics-memory's ledger is the input",
+  "description": "The self-improvement loop for dsh: session signals become lessons and human-approved skill drafts.",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -31,7 +31,9 @@
   "files": [
     "lib",
     "cordis.patch.yml",
-    "src"
+    "src",
+    "detail",
+    "locale/*.json"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -91,5 +93,8 @@
   },
   "dependencies": {
     "@aiwayds/dsh-jev-core": "^0.2.0"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json"
   }
 }
