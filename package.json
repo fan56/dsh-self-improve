@@ -5,7 +5,7 @@
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -33,7 +33,8 @@
     "cordis.patch.yml",
     "src",
     "detail",
-    "locale/*.json"
+    "locale/*.json",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",

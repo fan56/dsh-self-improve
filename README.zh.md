@@ -5,7 +5,6 @@
   **[dsh](https://github.com/deepseek-ai/deepseek-harness) 的自我改进回路：会话信号沉淀为教训（低风险自动生效）与技能草稿（人工审批后才装机）——让助手从自己的错误里变好。**
 
   [![npm version](https://img.shields.io/npm/v/@aiwayds/dsh-self-improve.svg?label=npm)](https://www.npmjs.com/package/@aiwayds/dsh-self-improve)
-  [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/fan56/dsh-self-improve/blob/main/LICENSE)
   [![requires dsh](https://img.shields.io/badge/dsh-%3E%3D0.3.0--rc.1-2A7BFF.svg)](https://github.com/deepseek-ai/deepseek-harness)
 
   [English](README.md) | 简体中文
@@ -66,4 +65,4 @@ dsh plugin --profile desktop add @aiwayds/dsh-self-improve
 
 ---
 
-*License: Apache-2.0. 作者 fan56。*
+本项目基于 [Apache 2.0-NC 许可证](./LICENSE) 发布（标识：LicenseRef-Apache-2.0-NC；NC 指 No Claude，不是 Non-Commercial）。该许可证为 source-available 许可，不是 OSI 认可的开源许可证。许可证文本取自 [try-works/apachenc](https://github.com/try-works/apachenc)，仅删去了其中可选的自动化代理提示段。Copyright 2026 fan56。
